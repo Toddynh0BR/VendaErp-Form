@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ativação - Blue Erp</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet">
+
+      <link rel="icon" href="assets/icon.svg" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="code.js"></script>
+</head>
+<body>
+ <img src="assets/background.png" alt="background" class="background-image">
+ 
+ <main>
+  <form class="" id="my-form">
+    <h2>Seja bem-vindo(a)!</h2>
+    <p>Preencha os dados abaixo para começar a usar:</p>
+
+    <div class="input-wrapper">
+     <label for="nome">Nome completo<strong>*</strong></label>
+     <input 
+     id="nome" 
+     name="nome" 
+     type="text" 
+     placeholder="Nome completo"
+     required>
+    </div>
+
+    <div class="input-wrapper">
+     <label for="email">E-mail<strong>*</strong></label>
+     <input 
+     id="email" 
+     name="email" 
+     type="email" 
+     placeholder="Ex: seunome@suaempresa.com.br"
+     required>
+    </div>
+
+    <div class="input-wrapper">
+     <label for="senha">Senha<strong>*</strong></label>
+     <input 
+     id="senha" 
+     name="senha" 
+     type="text" 
+     placeholder="Insira sua senha"
+     required>
+    </div>
+
+    <div class="input-wrapper">
+     <label for="telefone">WhatsApp<strong>*</strong></label>
+     <input 
+     id="telefone" 
+     name="telefone" 
+     type="text" 
+     placeholder="Ex: (00) 0 0000-0000"
+     maxlength="15"
+     required>
+    </div>
+
+    <div class="input-wrapper">
+     <label for="cnpj">CNPJ<strong>*</strong></label>
+     <input 
+     id="cnpj" 
+     name="cnpj" 
+     type="text" 
+     placeholder="Ex: 00.000.000/0000-00"
+     maxlength="18"
+     required>
+    </div>
+
+    <div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"></div>
+
+    <input id="input-submit" type="submit" value="Comece a usar">
+  </form>
+
+  <div id="code" class="HIDE">
+ <h2>Conta criada!</h2>
+    <p>Copie e cole aqui o código enviado para o seu email para ativar sua conta:</p>
+
+    <div class="input-wrapper">
+     <label for="code">Código de uso único<strong>*</strong></label>
+     <input 
+     id="codeinput" 
+     type="text" 
+     placeholder="Ex: 51cXFXShJA"
+     required>
+    </div>
+
+    <button id="sendConfirmation"   style="
+    height: 4.5rem;
+    width: 60%;
+    font-family: 'Mulish', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: #00000010 0 0 5px 0px;
+    background-color: #FAE556;
+    border: 1px solid #e5e5e5;
+    border-radius: 1.6rem;
+    margin-top: 2rem;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+
+  "
+    onmouseover="this.style.transform='scale(1.1)'"
+  onmouseout="this.style.transform='scale(1)'"
+  onclick="SendConfirmation()">Enviar</button>
+  </div>
+  <img src="assets/banner.png" alt="banner" class="banner-image">
+ </main>
+
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+</body>
+
+</html>
